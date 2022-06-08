@@ -5,3 +5,4 @@
 
 **Cluster tips**
 * [RStudio on Hulk](https://github.com/Hansen-Phenomics/HansenWiki/wiki/Tips-and-tricks-for-using-RstudioServer-on-Hulk)
+* [Mount SCOP on Hulk](https://github.com/Hansen-Group/HansenWiki/wiki/Mounting-Single-Cell-Platform-projects-on-hulk-porus)
