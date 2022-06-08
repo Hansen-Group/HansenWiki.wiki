@@ -1,4 +1,3 @@
-# Tips and tricks for using RstudioServer on Hulk
 
 This document was written by Malte Thodberg and last updated 2022-06-08.
 
