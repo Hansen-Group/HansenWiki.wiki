@@ -1,1 +1,1 @@
-Responsible Person: roman.thielemann@sund.ku.dk
+ 
