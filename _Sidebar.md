@@ -1,6 +1,6 @@
 **Wiki**
 * [Home](https://github.com/Hansen-Phenomics/HansenWiki/wiki)
-* [Getting started]()
+* [Getting started](https://github.com/Hansen-Phenomics/HansenWiki/wiki/Git:-Getting-started)
 
 
 **Cluster tips**
