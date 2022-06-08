@@ -4,4 +4,4 @@
 
 
 **Cluster tips**
-* [RStudio on Hulk]()
+* [RStudio on Hulk](https://github.com/Hansen-Phenomics/HansenWiki/Tips_and_tricks_for_RStudioServer_on_hulk.md)
