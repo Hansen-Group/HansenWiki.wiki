@@ -13,7 +13,7 @@ You will need to be on an ethernet connection at CBMR or connected via KU VPN.
 
 If you have trouble connecting over KU VPN, you can try ssh tunneling via porus. First execute this command in the terminal:
 
-`ssh -L 9000:hulk:8787 nzl922@porus01.sund.root.ku.dk`
+`ssh -L 9000:hulk:8787 abc123@porus01.sund.root.ku.dk`
 
 And then visit <http://localhost:9000> for RStudioServer. 
 
