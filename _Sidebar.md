@@ -1,7 +1,6 @@
 **Wiki**
 * [Home](https://github.com/Hansen-Phenomics/HansenWiki/wiki)
 * [About this Git Account](https://github.com/Hansen-Phenomics/HansenWiki/wiki/Git:-Getting-started)
-* [About this Git Account](https://github.com/Hansen-Phenomics/HansenWiki/wiki/Git:-Getting-started)
 * [Booking rooms at CBMR](https://github.com/Hansen-Group/HansenWiki/wiki/Booking-rooms-at-CBMR)
 
 **Cluster tips**
