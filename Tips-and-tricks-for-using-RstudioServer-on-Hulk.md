@@ -50,3 +50,7 @@ The official cluster wiki contains a guide for how to mount hulk/porus locally v
 If you have a newer Apple Silicon Mac (M1), you need some additional actions to enable sshfs, described here:
 
 <https://techstuffer.com/fuse-for-macos-apple-silicon-m1/>
+
+## Fixing error when producing plots 
+
+If you see an error when trying to produce plots along these lines: `RStudio? Errors:  Shadow graphics device error: r error 4 (R code execution error) & unable to open connection to X11 display`, you can fix this by going Tools > Global options > General > Graphics and select “Cairo”. After restarting RStudioServer you should be able to plot.
