@@ -1,4 +1,3 @@
-
 This document was written by Malte Thodberg and last updated 2022-06-08.
 
 Official cluster wiki: <https://sites.google.com/site/cmbrgenetics/cluster>
@@ -15,17 +14,24 @@ If you have trouble connecting over KU VPN, you can try ssh tunneling via porus.
 
 `ssh -L 9000:hulk:8787 abc123@porus01.sund.root.ku.dk`
 
-And then visit <http://localhost:9000> for RStudioServer. 
+And then visit <http://localhost:9000> for RStudioServer.
 
 ## Edit `~/.R/Makevars` to use a newer C++ version
 
-hulk is very old, so you might not be able to install R-packages that depends on newer C++ compilers. Instead you can edit your `~/.R/Makevars` file to point to a local and newer version of C++:
+Hulk is very old, so you might not be able to install R-packages that depends on newer C++ compilers. Instead you can edit your `~/.R/Makevars` file to point to a local and newer version of C++:
 
 `CC=/opt/rh/devtoolset-11/root/usr/bin/gcc`
-
 `CXX=/opt/rh/devtoolset-11/root/usr/bin/g++`
-
 `CXX11=/opt/rh/devtoolset-11/root/usr/bin/g++`
+`CXX14=/opt/rh/devtoolset-11/root/usr/bin/g++`
+
+Some packages will require additional flags set in the same file:
+`CXXFLAGS=-O3 -march=native -Wno-ignored-attributes`
+`CXX11FLAGS=-O3 -march=native -Wno-ignored-attributes`
+`CXX14FLAGS=-O3 -march=native -Wno-ignored-attributes`
+`CXXPICFLAGS=-fPIC`
+`CXX11PICFLAGS=-fPIC`
+`CXX14PICFLAGS=-fPIC`
 
 You will need to restart RStudioServer server for these to take effect.
 
@@ -51,6 +57,6 @@ If you have a newer Apple Silicon Mac (M1), you need some additional actions to 
 
 <https://techstuffer.com/fuse-for-macos-apple-silicon-m1/>
 
-## Fixing error when producing plots 
+## Fixing error when producing plots
 
-If you see an error when trying to produce plots along these lines: `RStudio? Errors:  Shadow graphics device error: r error 4 (R code execution error) & unable to open connection to X11 display`, you can fix this by going Tools > Global options > General > Graphics and select “Cairo”. After restarting RStudioServer you should be able to plot.
+If you see an error when trying to produce plots along these lines: `RStudio? Errors:  Shadow graphics device error: r error 4 (R code execution error) & unable to open connection to X11 display`, you can fix this by going Tools \> Global options \> General \> Graphics and select "Cairo". After restarting RStudioServer you should be able to plot.
