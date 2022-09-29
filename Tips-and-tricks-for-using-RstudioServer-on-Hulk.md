@@ -21,16 +21,25 @@ And then visit <http://localhost:9000> for RStudioServer.
 Hulk is very old, so you might not be able to install R-packages that depends on newer C++ compilers. Instead you can edit your `~/.R/Makevars` file to point to a local and newer version of C++:
 
 `CC=/opt/rh/devtoolset-11/root/usr/bin/gcc`
+
 `CXX=/opt/rh/devtoolset-11/root/usr/bin/g++`
+
 `CXX11=/opt/rh/devtoolset-11/root/usr/bin/g++`
+
 `CXX14=/opt/rh/devtoolset-11/root/usr/bin/g++`
 
 Some packages will require additional flags set in the same file:
+
 `CXXFLAGS=-O3 -march=native -Wno-ignored-attributes`
+
 `CXX11FLAGS=-O3 -march=native -Wno-ignored-attributes`
+
 `CXX14FLAGS=-O3 -march=native -Wno-ignored-attributes`
+
 `CXXPICFLAGS=-fPIC`
+
 `CXX11PICFLAGS=-fPIC`
+
 `CXX14PICFLAGS=-fPIC`
 
 You will need to restart RStudioServer server for these to take effect.
