@@ -9,7 +9,7 @@ From left to right: Mette Andersen Lepola, Asmat Ullah, Anne Lundager Madsen, Li
 ## How do I use the wiki?
 The goal of this Wiki is to provide a place where we can collect tips, guides, and other useful information for members of the Hansen group.
 
-You can see check out the existing tips by clicking on the links in the box on the top-right. Every tip is added as a new GitHub page. The pages are grouped based on their content, currently into *CBMR tips* and *Cluster tips*.
+You can check out the existing tips by clicking on the links in the box on the top-right. Every tip is added as a new GitHub page. The pages are grouped based on their content, currently into *CBMR tips* and *Cluster tips*.
 
 ## How do I add new tips & guides?
 Adding new tips is not hard. You simply have to 
