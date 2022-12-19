@@ -4,13 +4,15 @@ Official cluster wiki: <https://sites.google.com/site/cmbrgenetics/cluster>
 
 ## Access RStudioServer on Hulk
 
-You can access RStudioServer on Hulk by typing this address in a brower:
+When using a physical ethernet connection at CBMR, you can access RStudioServer on Hulk by typing this address in a brower:
 
 <http://hulk:8787>
 
-You will need to be on an ethernet connection at CBMR or connected via KU VPN.
+When using VPN, you can use:
 
-If you have trouble connecting over KU VPN, you can try ssh tunneling via porus. First execute this command in the terminal:
+<http://hulk.sund.root.ku.dk:8787/>
+
+If you still have trouble connecting over KU VPN, you can try ssh tunneling via porus. First execute this command in the terminal:
 
 `ssh -L 9000:hulk:8787 abc123@porus01.sund.root.ku.dk`
 
@@ -46,7 +48,7 @@ You will need to restart RStudioServer server for these to take effect.
 
 ## Edit `~/.Renviron` to control library and tempoary locations
 
-If you install a lot of R-packages they will be default be placed in personal home directory, which can subsequently run out of space quickly. To avoid this, you can put your R-packages in local folder instead, by adding this line to your `~/.Renviron` file:
+Installed R-packages will by default be placed in your personal home directory. If you do not want this, you can put your R-packages in local folder instead, by adding this line to your `~/.Renviron` file:
 
 `R_LIBS_USER="/emc/cbmr/users/abc123/R/%v"`
 
