@@ -5,6 +5,7 @@
 
 **CBMR Tips**
 * [Booking rooms at CBMR](https://github.com/Hansen-Group/HansenWiki/wiki/Booking-rooms-at-CBMR)
+* [Booking rooms at the 15th floor (Faculty Lounge](https://github.com/Hansen-Group/HansenWiki/wiki/Booking-rooms-at-the-15th-floor-of-the-Tower-(Faculty-Lounge))
 
 **Cluster tips**
 * [RStudio on Hulk](https://github.com/Hansen-Phenomics/HansenWiki/wiki/Tips-and-tricks-for-using-RstudioServer-on-Hulk)
