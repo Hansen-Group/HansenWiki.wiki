@@ -14,10 +14,11 @@ If you are at CBMR and plugged in via an ethernet cable, you can connect without
 
 ## Monitor usage
 
-To see who is currently using RStudioServer, you can login onto the server directly via `ssh` and use `htop`:
+To see who is currently using RStudioServer, you can login onto the server directly via `ssh`:
 
 `ssh abc123@esrumcont01fl.unicph.domain`
-`htop`
+
+And use `htop` for all users or htop -u abc123 to only see your own user:
 
 ## Trouble shooting being unable to connect to RStudioServer.
 
