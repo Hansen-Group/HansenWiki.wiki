@@ -12,6 +12,12 @@ http://esrumcont01fl:8787
 
 If you are at CBMR and plugged in via an ethernet cable, you can connect without the VPN (see the cluster page for how to set this up)
 
+## Monitor usage
+
+To see who is currently using RStudioServer, you can login onto the server directly via `ssh` and use `htop`:
+
+`ssh abc123@esrumcont01fl.unicph.domain`
+`htop`
 
 ## Trouble shooting being unable to connect to RStudioServer.
 
