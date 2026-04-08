@@ -4,6 +4,7 @@
 * [Playground :)](https://github.com/Hansen-Group/HansenWiki/wiki/Testing-Playground-:\))
 
 **CBMR Tips**
+* [AI/LMM accounts](https://github.com/Hansen-Group/HansenWiki/wiki/AI-LMM-accounts-in-the-Hansen-Group)
 * [Booking rooms at CBMR](https://github.com/Hansen-Group/HansenWiki/wiki/Booking-rooms-at-CBMR)
 * [Booking rooms at the 15th floor (Faculty Lounge](https://github.com/Hansen-Group/HansenWiki/wiki/Booking-rooms-at-the-15th-floor-of-the-Tower-(Faculty-Lounge))
 
